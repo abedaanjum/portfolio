@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Selector</title>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="h-screen flex items-center justify-center transition-colors duration-500">
+
+    <div class="bg-white px-10 py-8 rounded-2xl shadow-lg text-center">
+        <p id="a" class="text-3xl text-blue-500 mb-6 font-medium">
+            Colour Select
+        </p>
+
+        <input 
+            class="w-24 h-12 cursor-pointer rounded-md border"
+            type="color"
+            id="clrs"
+        >
+    </div>
+
+<script> 
+
+    document.querySelector('#clrs').addEventListener('change', (b) => {
+        document.querySelector('body').style.backgroundColor = b.target.value
+        console.log(b.target.value)
+    })
+</script>
+
+</body>
+</html>
